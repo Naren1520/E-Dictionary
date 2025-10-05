@@ -24,4 +24,6 @@ No installation required. Just open `index.html` in your browser.
 
 ## Author
 Naren S J
+narensonu1520@gmail.com
+8296833381
 
